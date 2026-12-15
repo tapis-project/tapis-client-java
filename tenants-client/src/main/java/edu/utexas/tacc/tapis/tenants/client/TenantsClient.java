@@ -58,7 +58,7 @@ public class TenantsClient
      * constructor typically used in production.
      * 
      * The path includes the URL prefix up to and including the service root.  By
-     * default this value is http://localhost:8080/v3.  In more production-like
+     * default, this value is http://localhost:8080/v3.  In more production-like
      * environments the protocol will be https and the host/port will be specific to 
      * that environment.  For example, a development environment might define its
      * base url as https://tenant1.develop.tapis.io/v3.

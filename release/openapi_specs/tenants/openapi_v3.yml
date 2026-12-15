@@ -689,6 +689,12 @@ components:
           type: string
           pattern: (\w)*
           description: The unique identifier for the tenant.
+        tms_mode:
+          type: string
+          description: The TMS mode. Unsupported, ExplicitTrust, ImplicitTrust.
+        tms_resource_provider:
+          type: string
+          description: The TMS resource provider id. Must be set for ImplicitMode.
         base_url:
           type: string
           description: The base URL for the tenant.
